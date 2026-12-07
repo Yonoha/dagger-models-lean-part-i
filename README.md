@@ -1,5 +1,7 @@
 # Models for dagger categories I: Lean companion
 
+All four main theorems of Part I (Theorems A, B, C, and D) are formalized and proved in Lean.
+
 This is the **AI-assisted** Lean companion to *Models for dagger
 (infinity,1)-categories I: Dagger simplicial sets and unitary cores*,
 by Keima Akasaka. The English catalogue identifies its prose and summaries
