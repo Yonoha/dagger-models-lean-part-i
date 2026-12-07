@@ -3,10 +3,11 @@ version: "v0.4"
 project:
   name: "Dagger models in Lean"
   description: >-
-    The retained 27-Challenge foundation snapshot is a partial formalization
-    of foundational constructions from Models for dagger (infinity,1)-categories I.
-    The following foundation inventory describes that historical scope; current
-    A/B/C/D source integration and local checks are recorded separately below.
+    All four main theorems of Models for dagger (infinity,1)-categories I
+    (Theorems A, B, C, and D) are formalized and proved in Lean. The main
+    entry points are in lean/MainTheoremsABCD.lean, and MAIN_THEOREMS.md records
+    the theorem statements and local verification. The foundation inventory
+    below describes the earlier 27-Challenge snapshot.
     It constructs the reversal simplex category and
     dagger simplicial sets, proves their presheaf equivalence and presentability,
     constructs the actual free-forgetful adjunction and its zero-skeleton pushout
@@ -674,10 +675,10 @@ automation:
     no independent human mathematical review is claimed.
 fidelity:
   divergences: >-
-    The foundation-specific descriptions below record the retained 27-Challenge
-    milestone; separate A/B/C/D main-result status is given under alignment.
-    This remains a partial formalization of the manuscript. Fin (n+1) represents the ordinal [n],
-    and monotone-or-antitone is a property rather than an orientation tag.
+    The descriptions below document the earlier 27-Challenge foundation milestone.
+    The four proved main theorems are recorded under alignment.
+    Fin (n+1) represents the ordinal [n], and monotone-or-antitone is a property
+    rather than an orientation tag.
     The dagger simplicial-set involution is expressed degreewise using SSet.opObjEquiv.
     Bool represents the two vertices in the algebraic word obstruction and
     the two objects of the integer dagger groupoid; their simplicial nerve
