@@ -9,6 +9,7 @@ as AI-generated. Independent human correspondence review is pending.
 
 ## Start here
 
+- **[Paper (arXiv)](https://arxiv.org/abs/2608.29730)**.
 - **[English catalogue (PDF)](https://github.com/Yonoha/dagger-models-lean-part-i/releases/download/catalogue-20261125/part1-lean-formalization-companion-en.pdf)**: concise revised catalogue, 40 grouped substantial results.
 - **[Fixed paper-facing release: v0.2.0-rc1](https://github.com/Yonoha/dagger-models-lean-part-i/releases/tag/v0.2.0-rc1)**.
 - [Main A/B/C/D entry points](lean/MainTheoremsABCD.lean) and [exact statements and scope](MAIN_THEOREMS.md).
